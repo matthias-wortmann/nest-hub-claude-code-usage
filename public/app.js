@@ -174,7 +174,6 @@ function render(s) {
 
 // --- Touch ------------------------------------------------------------------------------
 // Big targets, instant feedback on pointerup, no zoom, no context menu.
-const PIXEL_HEART = '<svg viewBox="0 0 7 6"><path d="M1 0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0V1h1z"/></svg>';
 let petCount = 0;
 let reported = false;
 
@@ -196,7 +195,7 @@ function pet() {
   for (let i = 0; i < 3; i++) {
     const h = document.createElement('span');
     h.className = 'heart';
-    h.innerHTML = PIXEL_HEART;
+    h.innerHTML = window.Mascot.heart;
     h.style.left = `${130 + Math.random() * 110}px`;
     h.style.animationDelay = `${i * 0.15}s`;
     $('hearts').appendChild(h);

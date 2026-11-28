@@ -2,12 +2,12 @@
 
 # Funke — Claude-Code-Verbrauch auf deinem Google Nest Hub
 
-**Ein niedliches Pixel-Tierchen auf deinem Nest Hub zeigt deine Claude-Code-Limits — das
+**Eine niedliche 3D-Krabbe auf deinem Nest Hub zeigt deine Claude-Code-Limits — das
 5-Stunden-Fenster und die Woche — und reagiert darauf, was Claude gerade tut.**
 
 [English](README.md) · **Deutsch**
 
-<img src="docs/screenshots/hero.png" alt="Funke, ein Pixel-Funke, neben zwei Ringen mit 42 % des 5-Stunden-Limits und 63 % des Wochenlimits auf einem Google Nest Hub" width="760">
+<img src="docs/screenshots/hero.png" alt="Funke, eine glänzende 3D-Krabbe mit Stielaugen, neben zwei Ringen mit 42 % des 5-Stunden-Limits und 63 % des Wochenlimits auf einem Google Nest Hub" width="760">
 
 </div>
 
@@ -20,7 +20,7 @@ ohnehin auf deinem Schreibtisch steht.
 ## Was es kann
 
 - **Deine echten Plan-Limits** — 5-Stunden-Fenster und Woche in Prozent, mit Zeitpunkt, wann sie wieder frei sind.
-- **Ein Tierchen mit Stimmungen** — Funke tippt, während Claude arbeitet, schläft, wenn du weg
+- **Eine 3D-Krabbe mit Stimmungen** — Funke tippt mit den Scheren auf einem kleinen Laptop, während Claude arbeitet, schläft, wenn du weg
   bist, schwitzt kurz vor dem Limit und jubelt an Rekordtagen.
 - **Touch** — Funke antippen: es hüpft. Ring antippen: es erklärt ihn.
 - **4 Sprachen** — Deutsch, English, Français, Español.
@@ -30,7 +30,7 @@ ohnehin auf deinem Schreibtisch steht.
 - **Kostet keine Tokens** — die Animation läuft auf dem Hub.
 - **Optionaler Cloud-Modus** — der Hub bleibt aktuell, auch wenn dein Computer schläft (Cloudflare, kostenlos).
 
-<img src="docs/screenshots/moods.png" alt="Vier Stimmungen: wartet, arbeitet am Laptop, schläft, fast voll und schwitzt" width="760">
+<img src="docs/screenshots/moods.png" alt="Vier Stimmungen der Krabbe: wartet, tippt am Laptop, schläft, fast voll und schwitzt" width="760">
 
 ## Was du brauchst
 
@@ -79,9 +79,9 @@ ein paar Tokens:
 | --- | --- |
 | arbeitest in Claude Code | tippt auf einem kleinen Laptop |
 | machst Pause | wartet, blinzelt, grüsst |
-| bist 45 Min. weg | schläft ein (Zzz) |
+| bist 45 Min. weg | schliesst die Augen, die Stiele hängen (Zzz) |
 | erreichst 80 % des 5-Stunden-Fensters | schwitzt |
-| tippst Funke an | hüpft, zeigt Pixelherzen |
+| tippst Funke an | hüpft, winkt mit den Scheren, zeigt Herzen |
 | tippst einen Ring an | erklärt ihn: *„Letzte 5 Stunden: 42 % verbraucht, frei um 14:56.“* |
 
 Von 23 bis 7 Uhr wird gedimmt (eine Berührung macht hell). Läuft Musik oder ein Video auf dem Hub,
@@ -111,6 +111,6 @@ Hub frei und fragt, bevor es `~/.config/funke` löscht.
 
 ## Lizenz und Marken
 
-[MIT](LICENSE). Funke und alle Grafiken sind eigene Werke. Unabhängiges Community-Projekt, nicht
+[MIT](LICENSE). Funke und alle Grafiken sind eigene Werke — ein eigenständiges Krabben-Design, keine Kopie eines bestehenden Maskottchens. Unabhängiges Community-Projekt, nicht
 mit Anthropic oder Google verbunden. *Claude* und *Claude Code* sind Marken von Anthropic;
 *Google Nest*, *Nest Hub* und *Chromecast* sind Marken der Google LLC.

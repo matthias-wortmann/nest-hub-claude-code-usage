@@ -17,8 +17,8 @@ Demo URL parameters: `mood=idle|working|sleeping|tired|party`, `lang=en|de|fr|es
 
 - **A new language** — copy the `en` block in `public/i18n.js`, translate, add the code to
   `LANGUAGES` and to `setup.js`.
-- **A new mood or outfit** — Funke is drawn from text maps in `public/mascot.js`
-  (8-px cells, 16 × 18). Add a group there and a mood rule in `public/style.css`.
+- **A new mood or outfit** — Funke is plain SVG in `public/mascot.js` (gradients for the 3D
+  look). Add a group there and a mood rule in `public/style.css`.
 - **Windows autostart** in `setup.js`.
 
 ## Rules

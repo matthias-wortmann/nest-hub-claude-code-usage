@@ -1,7 +1,7 @@
 {
   "name": "nest-hub-claude-code-usage",
   "version": "1.0.0",
-  "description": "Funke – a cute pixel buddy that shows your Claude Code usage and plan limits (5-hour window, week) on a Google Nest Hub. Zero dependencies.",
+  "description": "Funke – a cute 3D crab that shows your Claude Code usage and plan limits (5-hour window, week) on a Google Nest Hub. Zero dependencies.",
   "license": "MIT",
   "private": true,
   "keywords": [
@@ -16,7 +16,7 @@
     "usage",
     "rate-limits",
     "status-line",
-    "pixel-art",
+    "3d-character",
     "smart-display"
   ],
   "repository": {

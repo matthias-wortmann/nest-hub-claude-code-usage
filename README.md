@@ -2,7 +2,7 @@
 
 # Funke — Claude Code usage on your Google Nest Hub
 
-**A cute pixel buddy on your Nest Hub that shows your Claude Code plan limits — the 5-hour
+**A cute 3D crab on your Nest Hub that shows your Claude Code plan limits — the 5-hour
 window and the week — and reacts to what Claude is doing right now.**
 
 [![CI](https://github.com/matthias-wortmann/nest-hub-claude-code-usage/actions/workflows/ci.yml/badge.svg)](https://github.com/matthias-wortmann/nest-hub-claude-code-usage/actions/workflows/ci.yml)
@@ -12,7 +12,7 @@ window and the week — and reacts to what Claude is doing right now.**
 
 **English** · [Deutsch](README.de.md)
 
-<img src="docs/screenshots/hero.png" alt="Funke, a pixel spark, next to two rings showing 42 % of the 5-hour limit and 63 % of the weekly limit on a Google Nest Hub" width="760">
+<img src="docs/screenshots/hero.png" alt="Funke, a glossy 3D crab with eyes on stalks, next to two rings showing 42 % of the 5-hour limit and 63 % of the weekly limit on a Google Nest Hub" width="760">
 
 </div>
 
@@ -25,7 +25,7 @@ no terminal to check.
 ## Features
 
 - **Your real plan limits** — 5-hour window and week, in percent, with the time they reset.
-- **A buddy with moods** — Funke types while Claude works, sleeps when you are away, sweats
+- **A 3D crab with moods** — Funke types on a tiny laptop while Claude works, sleeps when you are away, sweats
   when you are close to the limit and cheers on record days.
 - **Touch** — tap Funke and it jumps; tap a ring and it explains it.
 - **4 languages** — English, Deutsch, Français, Español (follows your settings, easy to extend).
@@ -35,7 +35,7 @@ no terminal to check.
 - **Costs no tokens** — the animation runs on the Hub; nothing is sent to Claude.
 - **Optional cloud mode** — keeps the Hub updated while your computer sleeps (free Cloudflare plan).
 
-<img src="docs/screenshots/moods.png" alt="Four moods: waiting (English), working on a laptop (German), sleeping (French), almost full and sweating (Spanish)" width="760">
+<img src="docs/screenshots/moods.png" alt="Four moods of the crab: waiting (English), typing on a laptop (German), sleeping (French), almost full and sweating (Spanish)" width="760">
 
 ## What you need
 
@@ -87,11 +87,11 @@ app. Two options:
 
 | Do | Funke … |
 | --- | --- |
-| work in Claude Code | types on a tiny laptop; the status shows *working* |
-| take a break | waits, blinks, greets you |
-| stay away 45 min | falls asleep (Zzz) |
+| work in Claude Code | types on a tiny laptop with its claws; the status shows *working* |
+| take a break | bobs, blinks, looks around, snaps its claws |
+| stay away 45 min | closes its eyes, stalks droop (Zzz) |
 | reach 80 % of the 5-hour window | sweats |
-| tap Funke | jumps, shows pixel hearts |
+| tap Funke | jumps, waves its claws, shows hearts |
 | tap a ring | explains it: *"Last 5 hours: 42 % used, resets at 14:56."* |
 
 From 23:00 to 07:00 the screen dims (a touch wakes it). The picture drifts by a few pixels every
@@ -139,7 +139,8 @@ New keys any time: `node cloud/deploy.js --rotate`.
 - On the Hub the page registers as a touch app via Google's Cast SDK, hides the SDK's media
   overlay (it swallows taps otherwise) and disables the idle timeout.
 - `public/` is the dashboard: one screen, 1024 × 600, scaled to any display. `mascot.js` draws
-  Funke from text maps — easy to remix.
+  Funke as plain SVG — the 3D look is light gradients, highlights and soft shadows, no WebGL,
+  so it runs smoothly on the Hub.
 
 ## Troubleshooting
 
@@ -167,6 +168,6 @@ a single block in `public/i18n.js`. Security reports: [SECURITY.md](SECURITY.md)
 
 ## License and trademarks
 
-[MIT](LICENSE). Funke and all artwork are original. This is an independent community project, not
+[MIT](LICENSE). Funke and all artwork are original — an independent crab design, not a copy of any existing mascot. This is an independent community project, not
 affiliated with or endorsed by Anthropic or Google. *Claude* and *Claude Code* are trademarks of
 Anthropic; *Google Nest*, *Nest Hub* and *Chromecast* are trademarks of Google LLC.
