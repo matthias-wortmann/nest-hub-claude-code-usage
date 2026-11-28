@@ -75,4 +75,14 @@ fs.writeFileSync(
 );
 shoot(`file://${path.join(tmp, 'hero.html')}`, path.join(OUT, 'hero.png'), 1400, 1000);
 shoot(`file://${path.join(tmp, 'moods.html')}`, path.join(OUT, 'moods.png'), 1400, 960);
+// social preview for links (GitHub, X, LinkedIn …): 1280 × 640
+fs.writeFileSync(
+  path.join(tmp, 'social.html'),
+  page(`<div style="display:flex;align-items:center;gap:44px;height:640px;padding:0 56px">
+    <div style="flex:0 0 430px"><div style="font-size:84px;font-weight:800;color:#3b2417;letter-spacing:-2px">Funke</div>
+    <div style="font-size:34px;line-height:1.25;color:#5a4636;margin-top:10px">Your Claude&nbsp;Code limits on a Google&nbsp;Nest&nbsp;Hub — with a pixel crab.</div>
+    <div style="font-size:22px;color:#8a6d58;margin-top:26px;white-space:nowrap">Open source · no dependencies · 4 languages</div></div>
+    <div class="tile" style="flex:1"><img src="${img('idle-en')}"></div></div>`)
+);
+shoot(`file://${path.join(tmp, 'social.html')}`, path.join(OUT, 'social-preview.png'), 1280, 640);
 fs.rmSync(tmp, { recursive: true, force: true });
