@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Funke · Claude Code usage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="screen" class="mood-idle">
+    <header class="top">
+      <div class="clock"><span id="time">--:--</span><span id="date"></span></div>
+      <div class="pill"><span class="dot"></span><span id="statusText">…</span></div>
+    </header>
+
+    <section class="stage">
+      <div id="bubble" class="bubble">…</div>
+      <button id="buddy" class="buddy" aria-label="Funke"><span id="mascot"></span><span id="hearts" class="hearts"></span></button>
+    </section>
+
+    <section class="limits">
+      <div class="rings">
+        <button class="ring-card none" id="ring5" data-kind="five">
+          <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="track-c" cx="60" cy="60" r="50" /><circle class="val" cx="60" cy="60" r="50" /></svg>
+          <span class="ring-text"><span class="pct">–</span><span class="ring-label" data-t="fiveHours"></span></span>
+          <span class="reset">&nbsp;</span>
+        </button>
+        <button class="ring-card none" id="ring7" data-kind="week">
+          <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="track-c" cx="60" cy="60" r="50" /><circle class="val" cx="60" cy="60" r="50" /></svg>
+          <span class="ring-text"><span class="pct">–</span><span class="ring-label" data-t="week"></span></span>
+          <span class="reset">&nbsp;</span>
+        </button>
+      </div>
+      <p id="today" class="today">&nbsp;</p>
+    </section>
+  </main>
+  <script src="i18n.js"></script>
+  <script src="mascot.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

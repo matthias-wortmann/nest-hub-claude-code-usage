@@ -1,0 +1,9 @@
+# secrets and personal settings never live in the repo (they are in ~/.config/funke)
+.env*
+*.pem
+*.key
+cloud/wrangler.toml
+cloud/.wrangler/
+node_modules/
+.DS_Store
+*.log
