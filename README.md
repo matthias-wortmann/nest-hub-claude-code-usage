@@ -2,7 +2,7 @@
 
 # Funke — Claude Code usage on your Google Nest Hub
 
-**A cute 3D crab on your Nest Hub that shows your Claude Code plan limits — the 5-hour
+**A cute pixel crab on your Nest Hub that shows your Claude Code plan limits — the 5-hour
 window and the week — and reacts to what Claude is doing right now.**
 
 [![CI](https://github.com/matthias-wortmann/nest-hub-claude-code-usage/actions/workflows/ci.yml/badge.svg)](https://github.com/matthias-wortmann/nest-hub-claude-code-usage/actions/workflows/ci.yml)
@@ -12,7 +12,7 @@ window and the week — and reacts to what Claude is doing right now.**
 
 **English** · [Deutsch](README.de.md)
 
-<img src="docs/screenshots/hero.png" alt="Funke, a glossy 3D crab with eyes on stalks, next to two rings showing 42 % of the 5-hour limit and 63 % of the weekly limit on a Google Nest Hub" width="760">
+<img src="docs/screenshots/hero.png" alt="Funke, a pixel-art crab with eyes on stalks and claws, next to two rings showing 42 % of the 5-hour limit and 63 % of the weekly limit on a Google Nest Hub" width="760">
 
 </div>
 
@@ -25,7 +25,7 @@ no terminal to check.
 ## Features
 
 - **Your real plan limits** — 5-hour window and week, in percent, with the time they reset.
-- **A 3D crab with moods** — Funke types on a tiny laptop while Claude works, sleeps when you are away, sweats
+- **A pixel crab with moods** — Funke types on a tiny laptop while Claude works, sleeps when you are away, sweats
   when you are close to the limit and cheers on record days.
 - **Touch** — tap Funke and it jumps; tap a ring and it explains it.
 - **4 languages** — English, Deutsch, Français, Español (follows your settings, easy to extend).
@@ -139,8 +139,7 @@ New keys any time: `node cloud/deploy.js --rotate`.
 - On the Hub the page registers as a touch app via Google's Cast SDK, hides the SDK's media
   overlay (it swallows taps otherwise) and disables the idle timeout.
 - `public/` is the dashboard: one screen, 1024 × 600, scaled to any display. `mascot.js` draws
-  Funke as plain SVG — the 3D look is light gradients, highlights and soft shadows, no WebGL,
-  so it runs smoothly on the Hub.
+  Funke from text maps on an 8-px grid (22 × 18 cells) — crisp at any size, easy to remix.
 
 ## Troubleshooting
 

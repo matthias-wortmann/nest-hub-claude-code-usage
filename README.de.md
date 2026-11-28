@@ -2,12 +2,12 @@
 
 # Funke — Claude-Code-Verbrauch auf deinem Google Nest Hub
 
-**Eine niedliche 3D-Krabbe auf deinem Nest Hub zeigt deine Claude-Code-Limits — das
+**Eine niedliche Pixel-Krabbe auf deinem Nest Hub zeigt deine Claude-Code-Limits — das
 5-Stunden-Fenster und die Woche — und reagiert darauf, was Claude gerade tut.**
 
 [English](README.md) · **Deutsch**
 
-<img src="docs/screenshots/hero.png" alt="Funke, eine glänzende 3D-Krabbe mit Stielaugen, neben zwei Ringen mit 42 % des 5-Stunden-Limits und 63 % des Wochenlimits auf einem Google Nest Hub" width="760">
+<img src="docs/screenshots/hero.png" alt="Funke, eine Pixel-Krabbe mit Stielaugen und Scheren, neben zwei Ringen mit 42 % des 5-Stunden-Limits und 63 % des Wochenlimits auf einem Google Nest Hub" width="760">
 
 </div>
 
@@ -20,7 +20,7 @@ ohnehin auf deinem Schreibtisch steht.
 ## Was es kann
 
 - **Deine echten Plan-Limits** — 5-Stunden-Fenster und Woche in Prozent, mit Zeitpunkt, wann sie wieder frei sind.
-- **Eine 3D-Krabbe mit Stimmungen** — Funke tippt mit den Scheren auf einem kleinen Laptop, während Claude arbeitet, schläft, wenn du weg
+- **Eine Pixel-Krabbe mit Stimmungen** — Funke tippt mit den Scheren auf einem kleinen Laptop, während Claude arbeitet, schläft, wenn du weg
   bist, schwitzt kurz vor dem Limit und jubelt an Rekordtagen.
 - **Touch** — Funke antippen: es hüpft. Ring antippen: es erklärt ihn.
 - **4 Sprachen** — Deutsch, English, Français, Español.

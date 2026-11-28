@@ -46,77 +46,70 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .bubble.swap { opacity: 0; transform: translateY(6px) scale(.97); }
 .buddy { position: relative; display: block; width: 390px; height: 340px; }
 .buddy:active .mascot { transform: scale(.97); }
-.mascot { position: absolute; left: 50%; bottom: 10px; width: 330px; height: 316px; margin-left: -165px; overflow: visible; transition: transform .15s; }
+.mascot { position: absolute; left: 50%; bottom: 10px; width: 340px; height: 312px; margin-left: -170px; overflow: visible; transition: transform .15s; }
 .mascot g, .mascot text { transform-box: fill-box; transform-origin: center; }
-.zzz text { fill: var(--muted); font: 700 18px system-ui, sans-serif; opacity: 0; }
-.c-lid, .c-lid-line, .c-mouth-open, .c-laptop, .c-sweat { display: none; }
+.c-ground { fill: #000; opacity: .3; }
+.zzz text { fill: var(--muted); font: 700 14px ui-monospace, 'Roboto Mono', monospace; opacity: 0; }
+.c-lid, .c-mouth-open, .c-laptop, .c-sweat { display: none; }
 
-/* idle: soft bob, swaying eye stalks, blinking, claws that wave and snap now and then */
-.c-bob { animation: bob 2.6s cubic-bezier(.45, 0, .55, 1) infinite; }
-.c-stalk-l { transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite; }
-.c-stalk-r { transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite reverse; }
-.c-eye { animation: blink 4.5s linear infinite; }
-.c-pupil { animation: look 9s ease-in-out infinite; }
-.c-arm-l { transform-origin: 90% 90%; animation: waveL 3.2s ease-in-out infinite; }
-.c-arm-r { transform-origin: 10% 90%; animation: waveR 3.2s ease-in-out infinite; }
-.c-arm-l .c-pincer { transform-origin: 70% 10%; animation: snap 3.2s ease-in-out infinite; }
-.c-arm-r .c-pincer { transform-origin: 30% 10%; animation: snap 3.2s ease-in-out infinite .4s; }
-.c-legs-l { transform-origin: 100% 0; animation: scuttle 2.6s ease-in-out infinite; }
-.c-legs-r { transform-origin: 0 0; animation: scuttle 2.6s ease-in-out infinite reverse; }
-.c-ground { transform-origin: center; animation: ground 2.6s cubic-bezier(.45, 0, .55, 1) infinite; }
-@keyframes bob { 0%, 50%, 100% { transform: translateY(0); } 25%, 75% { transform: translateY(4px); } }
-@keyframes ground { 0%, 50%, 100% { transform: scaleX(1); } 25%, 75% { transform: scaleX(1.04); } }
-@keyframes sway { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
-@keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
-@keyframes look { 0%, 35%, 100% { transform: translate(0, 0); } 45%, 60% { transform: translate(-3px, 1px); } 70%, 85% { transform: translate(3px, -1px); } }
-@keyframes waveL { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-7deg); } }
-@keyframes waveR { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(7deg); } }
-@keyframes snap { 0%, 80%, 100% { transform: rotate(0); } 86% { transform: rotate(-18deg); } 92% { transform: rotate(0); } }
-@keyframes scuttle { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(4deg); } }
+/* idle: bob, blink, eye stalks sway, claws wave and snap — in pixel steps */
+.c-bob { animation: bob 2.6s steps(4) infinite; }
+.c-stalk-l { transform-origin: 50% 100%; animation: sway 3.2s steps(2) infinite; }
+.c-stalk-r { transform-origin: 50% 100%; animation: sway 3.2s steps(2) infinite reverse; }
+.c-eye { animation: blink 4.5s steps(1) infinite; }
+.c-pupil { animation: look 9s steps(1) infinite; }
+.c-arm-l { transform-origin: 100% 100%; animation: waveL 2.6s steps(2) infinite; }
+.c-arm-r { transform-origin: 0 100%; animation: waveR 2.6s steps(2) infinite; }
+.c-arm-l .c-pincer { animation: snapL 3.2s steps(1) infinite; }
+.c-arm-r .c-pincer { animation: snapR 3.2s steps(1) infinite; }
+.c-legs-l { animation: scuttle 1.3s steps(2) infinite; }
+.c-legs-r { animation: scuttle 1.3s steps(2) infinite reverse; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+@keyframes sway { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(2px); } }
+@keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.15); } }
+@keyframes look { 0%, 40%, 100% { transform: translate(0, 0); } 50%, 70% { transform: translate(-8px, 0); } }
+@keyframes waveL { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes waveR { 0%, 100% { transform: translateY(-4px); } 50% { transform: translateY(0); } }
+@keyframes snapL { 0%, 84%, 100% { transform: translateX(0); } 88%, 94% { transform: translateX(-8px); } }
+@keyframes snapR { 0%, 84%, 100% { transform: translateX(0); } 88%, 94% { transform: translateX(8px); } }
+@keyframes scuttle { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(2px); } }
 
-/* working: types on a tiny laptop, pupils look down, claws tap */
+/* working: a tiny laptop, eyes down, claws tap the keys */
 .mood-working .c-laptop { display: inline; }
 .mood-working .c-mouth, .mood-working .c-cheek { display: none; }
-.mood-working .c-pupil { animation: none; transform: translate(0, 4px); }
-.mood-working .c-arm-l { animation: typeL .32s ease-in-out infinite alternate; }
-.mood-working .c-arm-r { animation: typeR .32s ease-in-out infinite alternate-reverse; }
-.mood-working .c-bob { animation-duration: 1.3s; }
-@keyframes typeL { from { transform: rotate(-40deg) translate(18px, 30px); } to { transform: rotate(-34deg) translate(18px, 36px); } }
-@keyframes typeR { from { transform: rotate(40deg) translate(-18px, 30px); } to { transform: rotate(34deg) translate(-18px, 36px); } }
+.mood-working .c-pupil { animation: none; transform: translateY(8px); }
+.mood-working .c-arm-l, .mood-working .c-arm-r { animation: tap .3s steps(1) infinite; }
+.mood-working .c-arm-r { animation-delay: .15s; }
+@keyframes tap { 0% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 
-/* sleeping: lids shut, stalks droop, slow breathing, Zzz */
-.mood-sleeping .c-lid, .mood-sleeping .c-lid-line { display: inline; }
-.mood-sleeping .c-eye { animation: none; }
-.mood-sleeping .c-stalk-l { animation: none; transform: rotate(-14deg); }
-.mood-sleeping .c-stalk-r { animation: none; transform: rotate(14deg); }
+/* sleeping: lids shut, stalks droop, Zzz */
+.mood-sleeping .c-lid { display: inline; }
+.mood-sleeping .c-pupil { display: none; }
+.mood-sleeping .c-eye, .mood-sleeping .c-arm, .mood-sleeping .c-pincer, .mood-sleeping .c-legs-l, .mood-sleeping .c-legs-r { animation: none; }
+.mood-sleeping .c-stalk-l, .mood-sleeping .c-stalk-r { animation: none; transform: translateY(6px); }
 .mood-sleeping .c-bob { animation-duration: 5.2s; }
-.mood-sleeping .c-arm, .mood-sleeping .c-pincer, .mood-sleeping .c-legs-l, .mood-sleeping .c-legs-r { animation: none; }
-.mood-sleeping .zzz text { animation: zzz 4.5s ease-in-out infinite; }
+.mood-sleeping .zzz text { animation: zzz 4.5s steps(6) infinite; }
 .mood-sleeping .zzz text:nth-child(2) { animation-delay: 1.5s; }
 .mood-sleeping .zzz text:nth-child(3) { animation-delay: 3s; }
 @keyframes zzz { 0% { opacity: 0; transform: translate(0, 10px); } 30% { opacity: 1; } 80%, 100% { opacity: 0; transform: translate(6px, -12px); } }
 
-/* tired: a drop of sweat, half-closed eyes */
-.mood-tired .c-sweat { display: inline; animation: drip 2.6s ease-in infinite; }
-.mood-tired .c-eye { animation: none; transform: scaleY(.72) translateY(3px); }
-@keyframes drip { 0%, 30% { opacity: 1; transform: translateY(0); } 100% { opacity: .15; transform: translateY(20px); } }
+/* tired: sweat drop */
+.mood-tired .c-sweat { display: inline; animation: drip 2.6s steps(5) infinite; }
+@keyframes drip { 0%, 30% { opacity: 1; transform: translateY(0); } 100% { opacity: .2; transform: translateY(20px); } }
 
-/* tapped / record day: jump, claws up, big smile */
-.boing .c-hop { animation: hop .7s cubic-bezier(.3, 1.6, .5, 1) 1; }
-.mood-party .c-hop { animation: hop .9s cubic-bezier(.3, 1.6, .5, 1) infinite; }
-.boing .c-mouth, .mood-party .c-mouth, .boing .c-laptop, .boing .c-lid, .boing .c-lid-line { display: none; }
+/* tapped / record day: jump, claws up, open mouth */
+.boing .c-hop { animation: hop .6s steps(6) 1; }
+.mood-party .c-hop { animation: hop .8s steps(6) infinite; }
+.boing .c-mouth, .mood-party .c-mouth, .boing .c-laptop, .boing .c-lid { display: none; }
 .boing .c-mouth-open, .mood-party .c-mouth-open { display: inline; }
-.boing .c-arm-l, .mood-party .c-arm-l { animation: cheerL .35s ease-in-out infinite alternate; }
-.boing .c-arm-r, .mood-party .c-arm-r { animation: cheerR .35s ease-in-out infinite alternate; }
-.boing .c-pincer, .mood-party .c-pincer { animation: snap .35s ease-in-out infinite; }
-@keyframes hop { 0%, 100% { transform: translateY(0); } 45% { transform: translateY(-30px); } }
-@keyframes cheerL { from { transform: rotate(8deg); } to { transform: rotate(22deg); } }
-@keyframes cheerR { from { transform: rotate(-8deg); } to { transform: rotate(-22deg); } }
+.boing .c-arm-l, .mood-party .c-arm-l, .boing .c-arm-r, .mood-party .c-arm-r { animation: cheer .3s steps(1) infinite; }
+@keyframes hop { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-28px); } }
+@keyframes cheer { 0% { transform: translateY(-8px); } 50% { transform: translateY(-16px); } }
 
 .hearts { position: absolute; inset: 20px 0 auto; height: 0; pointer-events: none; }
-.heart { position: absolute; width: 30px; height: 28px; animation: heart 1.4s ease-out forwards; }
+.heart { position: absolute; width: 28px; height: 24px; animation: heart 1.4s steps(8) forwards; }
 .heart svg { width: 100%; height: 100%; }
-@keyframes heart { 0% { opacity: 0; transform: translateY(0) scale(.6); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-96px) scale(1.1); } }
+@keyframes heart { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-96px); } }
 
 /* --- Limits --- */
 .limits { grid-row: 2; display: flex; flex-direction: column; justify-content: center; gap: 22px; min-width: 0; }
